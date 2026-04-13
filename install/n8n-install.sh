@@ -28,11 +28,16 @@ $STD npm install -g n8n
 msg_ok "Installed n8n"
 
 msg_info "Creating Service"
+
+LOCAL_IP_CUSTOM="192.168.1.200"
+DOMAIN_WEBHOOK="https://n8n.kxg.my.id"
+
 cat <<EOF >/opt/n8n.env
 N8N_SECURE_COOKIE=false
 N8N_PORT=5678
 N8N_PROTOCOL=http
-N8N_HOST=${LOCAL_IP}
+N8N_HOST=${LOCAL_IP_CUSTOM}
+DOMAIN_URL=${DOMAIN_WEBHOOK}
 EOF
 
 cat <<EOF >/etc/systemd/system/n8n.service
