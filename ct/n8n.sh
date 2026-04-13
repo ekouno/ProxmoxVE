@@ -39,7 +39,8 @@ function update_script() {
 N8N_SECURE_COOKIE=false
 N8N_PORT=5678
 N8N_PROTOCOL=http
-N8N_HOST=$LOCAL_IP
+N8N_HOST=192.168.1.200
+WEBHOOK_URL=https://n8n.kxg.my.id
 EOF
     systemctl daemon-reload
   fi
